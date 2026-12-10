@@ -1,0 +1,11 @@
+MODULE MA6212_ClearRequests
+ PERS bool clearDone:=TRUE;
+ PROC ClearRequests()
+ clearDone:=FALSE;
+ SetDO IIO_do1,0;
+ SetDO IIO_do2,0;
+ SetDO IIO_do8,0;
+ WaitTime 0.1;
+ clearDone:=TRUE;
+ ENDPROC
+ENDMODULE

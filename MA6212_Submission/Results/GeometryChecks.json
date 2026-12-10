@@ -1,0 +1,559 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "part": "MA_Elbow_01",
+      "other": "MA_BoxBottomStand",
+      "type": "intended flat support",
+      "bottomErrorM": 4.8339559022281264E-09,
+      "distanceM": 3.876190385199152E-08
+    },
+    {
+      "part": "MA_Elbow_01",
+      "other": "MA_PackingBox",
+      "type": "box walls",
+      "hit": "None"
+    },
+    {
+      "part": "MA_Gasket_01",
+      "other": "MA_PackingBox",
+      "type": "box walls",
+      "hit": "None"
+    },
+    {
+      "part": "MA_Elbow_02",
+      "other": "MA_BoxBottomStand",
+      "type": "intended flat support",
+      "bottomErrorM": -4.884154747308855E-09,
+      "distanceM": 2.979373857669998E-08
+    },
+    {
+      "part": "MA_Elbow_02",
+      "other": "MA_PackingBox",
+      "type": "box walls",
+      "hit": "None"
+    },
+    {
+      "part": "MA_Elbow_02",
+      "other": "MA_Elbow_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.02753227996826172
+    },
+    {
+      "part": "MA_Elbow_02",
+      "other": "MA_Gasket_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.026422735214233398
+    },
+    {
+      "part": "MA_Gasket_02",
+      "other": "MA_PackingBox",
+      "type": "box walls",
+      "hit": "None"
+    },
+    {
+      "part": "MA_Gasket_02",
+      "other": "MA_Elbow_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.13630641174316407
+    },
+    {
+      "part": "MA_Gasket_02",
+      "other": "MA_Gasket_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.13135614013671876
+    },
+    {
+      "part": "MA_Elbow_03",
+      "other": "MA_BoxBottomStand",
+      "type": "intended flat support",
+      "bottomErrorM": -5.053170049063027E-09,
+      "distanceM": 0
+    },
+    {
+      "part": "MA_Elbow_03",
+      "other": "MA_PackingBox",
+      "type": "box walls",
+      "hit": "None"
+    },
+    {
+      "part": "MA_Elbow_03",
+      "other": "MA_Elbow_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.2912097778320313
+    },
+    {
+      "part": "MA_Elbow_03",
+      "other": "MA_Gasket_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.2894516296386719
+    },
+    {
+      "part": "MA_Elbow_03",
+      "other": "MA_Elbow_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.02753223419189453
+    },
+    {
+      "part": "MA_Elbow_03",
+      "other": "MA_Gasket_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.026422773361206055
+    },
+    {
+      "part": "MA_Gasket_03",
+      "other": "MA_PackingBox",
+      "type": "box walls",
+      "hit": "None"
+    },
+    {
+      "part": "MA_Gasket_03",
+      "other": "MA_Elbow_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.3697753601074219
+    },
+    {
+      "part": "MA_Gasket_03",
+      "other": "MA_Gasket_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.36614044189453127
+    },
+    {
+      "part": "MA_Gasket_03",
+      "other": "MA_Elbow_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.136306396484375
+    },
+    {
+      "part": "MA_Gasket_03",
+      "other": "MA_Gasket_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.1313561248779297
+    },
+    {
+      "part": "MA_Elbow_04",
+      "other": "MA_BoxBottomStand",
+      "type": "intended flat support",
+      "bottomErrorM": -4.553004140372963E-09,
+      "distanceM": 6.302913971012458E-08
+    },
+    {
+      "part": "MA_Elbow_04",
+      "other": "MA_PackingBox",
+      "type": "box walls",
+      "hit": "None"
+    },
+    {
+      "part": "MA_Elbow_04",
+      "other": "MA_Elbow_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.028623140335083008
+    },
+    {
+      "part": "MA_Elbow_04",
+      "other": "MA_Gasket_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.023623132705688478
+    },
+    {
+      "part": "MA_Elbow_04",
+      "other": "MA_Elbow_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.11640365600585938
+    },
+    {
+      "part": "MA_Elbow_04",
+      "other": "MA_Gasket_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.11898040771484375
+    },
+    {
+      "part": "MA_Elbow_04",
+      "other": "MA_Elbow_03",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.3579566650390625
+    },
+    {
+      "part": "MA_Elbow_04",
+      "other": "MA_Gasket_03",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.3750540771484375
+    },
+    {
+      "part": "MA_Gasket_04",
+      "other": "MA_PackingBox",
+      "type": "box walls",
+      "hit": "None"
+    },
+    {
+      "part": "MA_Gasket_04",
+      "other": "MA_Elbow_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.023623306274414065
+    },
+    {
+      "part": "MA_Gasket_04",
+      "other": "MA_Gasket_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.01862333297729492
+    },
+    {
+      "part": "MA_Gasket_04",
+      "other": "MA_Elbow_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.11898056030273438
+    },
+    {
+      "part": "MA_Gasket_04",
+      "other": "MA_Gasket_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.15768899536132813
+    },
+    {
+      "part": "MA_Gasket_04",
+      "other": "MA_Elbow_03",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.37505413818359373
+    },
+    {
+      "part": "MA_Gasket_04",
+      "other": "MA_Gasket_03",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.42535177612304687
+    },
+    {
+      "part": "MA_Elbow_05",
+      "other": "MA_BoxBottomStand",
+      "type": "intended flat support",
+      "bottomErrorM": -2.0998555561035914E-08,
+      "distanceM": 0
+    },
+    {
+      "part": "MA_Elbow_05",
+      "other": "MA_PackingBox",
+      "type": "box walls",
+      "hit": "None"
+    },
+    {
+      "part": "MA_Elbow_05",
+      "other": "MA_Elbow_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.1636233673095703
+    },
+    {
+      "part": "MA_Elbow_05",
+      "other": "MA_Gasket_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.15862338256835937
+    },
+    {
+      "part": "MA_Elbow_05",
+      "other": "MA_Elbow_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.028623458862304687
+    },
+    {
+      "part": "MA_Elbow_05",
+      "other": "MA_Gasket_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.023623409271240237
+    },
+    {
+      "part": "MA_Elbow_05",
+      "other": "MA_Elbow_03",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.11640357971191406
+    },
+    {
+      "part": "MA_Elbow_05",
+      "other": "MA_Gasket_03",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.11898030090332032
+    },
+    {
+      "part": "MA_Elbow_05",
+      "other": "MA_Elbow_04",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.02753250312805176
+    },
+    {
+      "part": "MA_Elbow_05",
+      "other": "MA_Gasket_04",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.13630654907226564
+    },
+    {
+      "part": "MA_Gasket_05",
+      "other": "MA_PackingBox",
+      "type": "box walls",
+      "hit": "None"
+    },
+    {
+      "part": "MA_Gasket_05",
+      "other": "MA_Elbow_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.15862338256835937
+    },
+    {
+      "part": "MA_Gasket_05",
+      "other": "MA_Gasket_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.15362335205078126
+    },
+    {
+      "part": "MA_Gasket_05",
+      "other": "MA_Elbow_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.02362345886230469
+    },
+    {
+      "part": "MA_Gasket_05",
+      "other": "MA_Gasket_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.018623430252075197
+    },
+    {
+      "part": "MA_Gasket_05",
+      "other": "MA_Elbow_03",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.11898030853271485
+    },
+    {
+      "part": "MA_Gasket_05",
+      "other": "MA_Gasket_03",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.15768875122070314
+    },
+    {
+      "part": "MA_Gasket_05",
+      "other": "MA_Elbow_04",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.026422992706298828
+    },
+    {
+      "part": "MA_Gasket_05",
+      "other": "MA_Gasket_04",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.1313562469482422
+    },
+    {
+      "part": "MA_Elbow_06",
+      "other": "MA_BoxBottomStand",
+      "type": "intended flat support",
+      "bottomErrorM": -1.7838986510199106E-08,
+      "distanceM": 2.288818359375E-08
+    },
+    {
+      "part": "MA_Elbow_06",
+      "other": "MA_PackingBox",
+      "type": "box walls",
+      "hit": "None"
+    },
+    {
+      "part": "MA_Elbow_06",
+      "other": "MA_Elbow_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.3364886474609375
+    },
+    {
+      "part": "MA_Elbow_06",
+      "other": "MA_Gasket_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.33205929565429687
+    },
+    {
+      "part": "MA_Elbow_06",
+      "other": "MA_Elbow_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.16362322998046874
+    },
+    {
+      "part": "MA_Elbow_06",
+      "other": "MA_Gasket_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.1586232147216797
+    },
+    {
+      "part": "MA_Elbow_06",
+      "other": "MA_Elbow_03",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.02862331008911133
+    },
+    {
+      "part": "MA_Elbow_06",
+      "other": "MA_Gasket_03",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.02362332534790039
+    },
+    {
+      "part": "MA_Elbow_06",
+      "other": "MA_Elbow_04",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.2912098388671875
+    },
+    {
+      "part": "MA_Elbow_06",
+      "other": "MA_Gasket_04",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.36977532958984377
+    },
+    {
+      "part": "MA_Elbow_06",
+      "other": "MA_Elbow_05",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.027532054901123048
+    },
+    {
+      "part": "MA_Elbow_06",
+      "other": "MA_Gasket_05",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.13630621337890625
+    },
+    {
+      "part": "MA_Gasket_06",
+      "other": "MA_PackingBox",
+      "type": "box walls",
+      "hit": "None"
+    },
+    {
+      "part": "MA_Gasket_06",
+      "other": "MA_Elbow_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.33205929565429687
+    },
+    {
+      "part": "MA_Gasket_06",
+      "other": "MA_Gasket_01",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.3276464233398438
+    },
+    {
+      "part": "MA_Gasket_06",
+      "other": "MA_Elbow_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.15862326049804687
+    },
+    {
+      "part": "MA_Gasket_06",
+      "other": "MA_Gasket_02",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.15362327575683593
+    },
+    {
+      "part": "MA_Gasket_06",
+      "other": "MA_Elbow_03",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.023623367309570313
+    },
+    {
+      "part": "MA_Gasket_06",
+      "other": "MA_Gasket_03",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.018623395919799807
+    },
+    {
+      "part": "MA_Gasket_06",
+      "other": "MA_Elbow_04",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.28945169067382814
+    },
+    {
+      "part": "MA_Gasket_06",
+      "other": "MA_Gasket_04",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.36614041137695313
+    },
+    {
+      "part": "MA_Gasket_06",
+      "other": "MA_Elbow_05",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.026422527313232424
+    },
+    {
+      "part": "MA_Gasket_06",
+      "other": "MA_Gasket_05",
+      "type": "different slots",
+      "hit": "None",
+      "distanceM": 0.13135598754882813
+    }
+  ],
+  "supportRows": [
+    {
+      "pose": "conveyor direct flat",
+      "distanceM": 0,
+      "bottomErrorM": 5.551115123125783E-17
+    },
+    {
+      "pose": "middle V cradle",
+      "distanceM": 0
+    }
+  ],
+  "minimumDifferentSlotGapM": 0.01862333297729492,
+  "cartonOuterM": [
+    0.86,
+    0.83,
+    0.27
+  ],
+  "noVisibleConveyorOrBoxSaddles": true,
+  "middleCradleRetained": true,
+  "scope": "Native actual scene contact and clearance checks, static screenshots with temporary inspection visibility/poses restored. Geometric static support assessment; no rigid-body/friction dynamics simulation."
+}

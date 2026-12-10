@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "officialPackAndGo": true,
+  "officialUnpackAndWork": true,
+  "package": "RobotStudio/MA6212_Simulation.rspag",
+  "sha256": "7579035cd548b0b2636b65ad7f141d069043f7b59f20b25e68f0e0cb8c5860ec",
+  "bytes": 3414913,
+  "entry": "main",
+  "entryCalls": "RunSix",
+  "entryHasStationPath": true,
+  "simulatedObjectCount": 2,
+  "representativeRun": {
+    "file": "Results/SimulationResults.json",
+    "completed": 6,
+    "virtualBatchSeconds": 48.665,
+    "controllerId": "{7D8BA65D-B53C-4824-A695-B327165EF10B}",
+    "nativePlayCommand": "SimulationPlay"
+  },
+  "restoredPlayback": {
+    "file": "Results/PlaybackCheck.json",
+    "passed": true,
+    "completed": 6,
+    "virtualBatchSeconds": 48.978,
+    "controllerId": "{0C059BA2-FDCE-4F2A-944B-F092B7F999C6}",
+    "freshBoxReleases": 6,
+    "runFault": false,
+    "error": 0
+  },
+  "restoredSystem": {
+    "state": "Started",
+    "mapping": "Mapped",
+    "robotWareApiVersion": "8.2.0.2",
+    "installedDistribution": "RobotWare 8.2.2",
+    "modules": [
+      "BASE",
+      "MA6212_Cell",
+      "MA6212_ClearRequests",
+      "MA6212_Main",
+      "MA6212_Run"
+    ],
+    "component": "MA6212.CellLogic,MA6212.CellLogic.dll",
+    "componentStatus": "Loaded",
+    "connections": 16,
+    "savedNativeTraceSegments": 30,
+    "traceVisible": true
+  },
+  "startup": {
+    "externalControlAllowed": true,
+    "motionControlEnabled": true,
+    "guardStopResetToMotorsOn": true,
+    "writeAccessReleasedBeforePlay": true,
+    "details": "RW8 ControlStation normal startup and Reset were applied to the unpacked virtual controller; no controller code or targets were changed."
+  },
+  "externalTrajectoryAddInRequired": false,
+  "receivingComputerTested": false,
+  "archiveAudit": {
+    "crcPassed": true,
+    "entries": 143,
+    "noHistoricalFoldersOrDebugModules": true,
+    "exactRapidExportHashes": {
+      "RobotProgram.modx": "16a60097234b67c0669b5f63aeaf0b0aa6ae5dc86a4b5624dbd011077ed577eb",
+      "ToolData.modx": "a8c1c3f565258a141b10bd21e0e6bedf2b66ace9a3b6505b483d78a491d6006a",
+      "Main.modx": "171fd6afc413591e62a5364eda7c4d05d73688c305ee553b012e3d3470f2733e",
+      "ResetRequests.modx": "cad99acecced57e3e66eecc539233068dfbdaf69713bc0b8b5f0a87938d83ec7"
+    },
+    "componentsCopiedFromOfficialPackage": true
+  },
+  "scope": "Final official archive independently restored on this computer, controller started and mapped, then native Play completed six fresh workpieces with embedded travelled TCP rendering. Start clears the previous trail; Stop saves native polylines. A separate receiving computer has not been tested."
+}

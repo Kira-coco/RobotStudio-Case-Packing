@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net10.0-windows</TargetFramework><UseWPF>true</UseWPF><UseWindowsForms>true</UseWindowsForms><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><AssemblyName>MA6212.CellLogic</AssemblyName><EnableDefaultCompileItems>false</EnableDefaultCompileItems><RSBin Condition="'$(RSBin)' == ''">$(MSBuildProgramFiles32)\ABB\RobotStudio 2026\Bin</RSBin></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="CellLogic.cs" />
+    <Reference Include="ABB.Robotics.Controllers.PC"><HintPath>$(RSBin)\ABB.Robotics.Controllers.PC.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ABB.Robotics.Math"><HintPath>$(RSBin)\ABB.Robotics.Math.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ABB.Robotics.RobotStudio"><HintPath>$(RSBin)\ABB.Robotics.RobotStudio.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ABB.Robotics.RobotStudio.Environment"><HintPath>$(RSBin)\ABB.Robotics.RobotStudio.Environment.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ABB.Robotics.RobotStudio.Stations"><HintPath>$(RSBin)\ABB.Robotics.RobotStudio.Stations.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ABB.Robotics.RobotStudio.Stations.Forms"><HintPath>$(RSBin)\ABB.Robotics.RobotStudio.Stations.Forms.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
+

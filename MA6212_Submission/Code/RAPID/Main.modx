@@ -1,0 +1,5 @@
+MODULE MA6212_Main
+ PROC main()
+  RunSix;
+ ENDPROC
+ENDMODULE

@@ -1,0 +1,11 @@
+External model dependencies
+
+Elbow.stl: hollow extended elbow; outside diameter 215 mm; wall 15 mm; centreline radius 192.5 mm; 60-degree centreline turn / 120-degree internal angle; two 60 mm tangent ends. Assigned pipe mass is 2.5 kg. The extended shape differs from the brief's 150 mm height.
+Gasket.stl: assumed 5 mm gasket for the intermediate kinematic assembly contact.
+IntermediateSupport.stl: paired 30-degree V supports used only at the intermediate station. The conveyor and carton use direct horizontal placement.
+Robot.rslib: ABB IRB1300A 12 kg / 1.4 m robot library. ABB model identifiers are retained internally.
+CellLogic.rslib: the project's embedded Smart Component library, including workpiece feedback and actual travelled TCP display. Its source is supplied in Code/SmartComponent. It is loaded with the station and does not require a separate trajectory Add-In.
+
+The vacuum tool, conveyor, table, floor supports, carton, liner and saved travelled-path geometry are native RobotStudio station geometry. The official Pack & Go contains these objects and the required library dependencies.
+
+The native run path is sampled from actual simulation TCP positions. During motion, the component displays only already-travelled points. On Stop it creates persistent station polylines; save the station to retain the new route for reopening.

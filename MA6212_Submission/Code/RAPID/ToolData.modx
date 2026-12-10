@@ -1,0 +1,5 @@
+MODULE MA6212_Cell
+    ! Side-wall flexible cup: engineering geometry, load, seal compliance assumptions.
+    ! Centre contact TCP, z into workpiece, 220mm from flange.
+    PERS tooldata tMA_Vacuum:=[TRUE,[[0,0,220],[1,0,0,0]],[0.9,[0,0,110],[1,0,0,0],0.003,0.003,0.001]];
+ENDMODULE

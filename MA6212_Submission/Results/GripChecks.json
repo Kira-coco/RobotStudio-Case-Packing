@@ -1,0 +1,380 @@
+{
+  "passed": true,
+  "source": "SimulationResults.json",
+  "controllerId": "{7D8BA65D-B53C-4824-A695-B327165EF10B}",
+  "completed": 6,
+  "fault": false,
+  "batchVirtualSeconds": 48.665,
+  "eventCounts": {
+    "SIMULATION_START": 1,
+    "EMPTY_NEW_BOX_RESET": 1,
+    "CONVEYOR_FEED_START": 6,
+    "CONVEYOR_FEED_SAMPLE": 30,
+    "CONVEYOR_ARRIVED": 6,
+    "VISION_POSE_COMMITTED": 6,
+    "ATTACH_CONFIRMED": 12,
+    "MIDDLE_RELEASE_CONFIRMED": 6,
+    "GASKET_INSERT_START": 6,
+    "GASKET_INSERT_SAMPLE": 30,
+    "GASKET_ASSEMBLY_CONFIRMED": 6,
+    "BOX_RELEASE_CONFIRMED": 6,
+    "SIMULATION_STOP": 1
+  },
+  "parts": [
+    {
+      "part": 1,
+      "sequencePassed": true,
+      "gripModes": [
+        1,
+        2
+      ],
+      "localContactMatricesMeters": [
+        [
+          0.9999999999999911,
+          8.262445561212916e-08,
+          -1.0396889861888266e-07,
+          0.0,
+          -1.0396889882673328e-07,
+          2.5156020727197068e-09,
+          -0.9999999999999947,
+          0.0,
+          -8.262445535058434e-08,
+          0.9999999999999967,
+          2.5156106630933505e-09,
+          0.0,
+          0.000732439878874943,
+          -0.10750001584614799,
+          -0.01677750153445834,
+          1.0
+        ],
+        [
+          0.9999999999999848,
+          1.2642411209889793e-07,
+          -1.1928578078633372e-07,
+          0.0,
+          -1.1928578218031376e-07,
+          1.102621223372038e-08,
+          -0.9999999999999929,
+          0.0,
+          -1.2642411078362668e-07,
+          0.999999999999992,
+          1.1026227314319324e-08,
+          0.0,
+          0.034813152381962996,
+          -0.10750000060831318,
+          0.11041343613307993,
+          1.0
+        ]
+      ],
+      "maxMatrixResidual": 1.2642411209889793e-07,
+      "positionErrorsMm": [
+        8.49301801461002e-05,
+        8.385945925834029e-05
+      ],
+      "localContactSeparationMm": 131.67774902946198,
+      "gasketFaceContactDwellSeconds": 2.016,
+      "gasketTravelM": 0,
+      "gasketSamples": 5,
+      "maxGasketFaceMatrixResidual": 3.3306690738754696e-16,
+      "assemblyBeforeSecondAttachment": true
+    },
+    {
+      "part": 2,
+      "sequencePassed": true,
+      "gripModes": [
+        1,
+        2
+      ],
+      "localContactMatricesMeters": [
+        [
+          0.9999999999999964,
+          8.292735897820917e-08,
+          1.5276552719004028e-08,
+          0.0,
+          1.527655567673596e-08,
+          -3.566653906586373e-08,
+          -0.9999999999999993,
+          0.0,
+          -8.292735843334734e-08,
+          0.999999999999996,
+          -3.566654033270803e-08,
+          0.0,
+          0.0007324935250208634,
+          -0.10750001007762833,
+          -0.016777503940459848,
+          1.0
+        ],
+        [
+          0.999999999999992,
+          1.2672701488014798e-07,
+          -4.033112081672997e-11,
+          0.0,
+          -4.0327679426915865e-11,
+          -2.7155928909502013e-08,
+          -0.9999999999999996,
+          0.0,
+          -1.2672701488124317e-07,
+          0.9999999999999917,
+          -2.7155928904391175e-08,
+          0.0,
+          0.03481319086116748,
+          -0.1074999899730478,
+          0.110413437791047,
+          1.0
+        ]
+      ],
+      "maxMatrixResidual": 1.2672701488124317e-07,
+      "positionErrorsMm": [
+        3.722896653066819e-05,
+        4.936348951025854e-05
+      ],
+      "localContactSeparationMm": 131.67774902946212,
+      "gasketFaceContactDwellSeconds": 2.016,
+      "gasketTravelM": 0,
+      "gasketSamples": 5,
+      "maxGasketFaceMatrixResidual": 2.220446049250313e-16,
+      "assemblyBeforeSecondAttachment": true
+    },
+    {
+      "part": 3,
+      "sequencePassed": true,
+      "gripModes": [
+        1,
+        2
+      ],
+      "localContactMatricesMeters": [
+        [
+          0.9999999999999911,
+          8.298106340971967e-08,
+          -1.0386734901682202e-07,
+          0.0,
+          -1.0386734734008214e-07,
+          -2.020629948262096e-08,
+          -0.9999999999999944,
+          0.0,
+          -8.298106550849396e-08,
+          0.9999999999999964,
+          -2.0206290863597843e-08,
+          0.0,
+          0.0007325793646675693,
+          -0.10750002756577737,
+          -0.01677747996408796,
+          1.0
+        ],
+        [
+          0.9999999999999848,
+          1.2678071954845972e-07,
+          -1.1918423217948456e-07,
+          0.0,
+          -1.1918423069669759e-07,
+          -1.1695689327081585e-08,
+          -0.9999999999999928,
+          0.0,
+          -1.2678072094240056e-07,
+          0.9999999999999919,
+          -1.1695674216818888e-08,
+          0.0,
+          0.034813291854839265,
+          -0.10750000942576912,
+          0.1104134577069108,
+          1.0
+        ]
+      ],
+      "maxMatrixResidual": 1.2678072094240056e-07,
+      "positionErrorsMm": [
+        6.489519053359142e-05,
+        6.143467080418924e-05
+      ],
+      "localContactSeparationMm": 131.67774902946195,
+      "gasketFaceContactDwellSeconds": 2.016,
+      "gasketTravelM": 0,
+      "gasketSamples": 5,
+      "maxGasketFaceMatrixResidual": 2.220446049250313e-16,
+      "assemblyBeforeSecondAttachment": true
+    },
+    {
+      "part": 4,
+      "sequencePassed": true,
+      "gripModes": [
+        1,
+        2
+      ],
+      "localContactMatricesMeters": [
+        [
+          0.999999999999972,
+          8.081291683973823e-08,
+          -2.2319503148806527e-07,
+          0.0,
+          -2.231950371627754e-07,
+          7.02203334948106e-08,
+          -0.9999999999999727,
+          0.0,
+          -8.081290116690646e-08,
+          0.9999999999999942,
+          7.022035153185059e-08,
+          0.0,
+          0.0007325272126905147,
+          -0.10750003208571557,
+          -0.016777483379790792,
+          1.0
+        ],
+        [
+          0.9999999999999637,
+          1.2461257436352565e-07,
+          -2.385119106900555e-07,
+          0.0,
+          -2.3851192050092217e-07,
+          7.873094368355574e-08,
+          -0.9999999999999686,
+          0.0,
+          -1.246125555852539e-07,
+          0.9999999999999892,
+          7.873097340513734e-08,
+          0.0,
+          0.03481325488026261,
+          -0.10750002552104765,
+          0.11041345022443533,
+          1.0
+        ]
+      ],
+      "maxMatrixResidual": 2.3851192050092217e-07,
+      "positionErrorsMm": [
+        3.288475075947829e-05,
+        3.7267400489924136e-05
+      ],
+      "localContactSeparationMm": 131.67774902946175,
+      "gasketFaceContactDwellSeconds": 2.016,
+      "gasketTravelM": 0,
+      "gasketSamples": 5,
+      "maxGasketFaceMatrixResidual": 2.220446049250313e-16,
+      "assemblyBeforeSecondAttachment": true
+    },
+    {
+      "part": 5,
+      "sequencePassed": true,
+      "gripModes": [
+        1,
+        2
+      ],
+      "localContactMatricesMeters": [
+        [
+          0.999999999999938,
+          8.265300179398293e-08,
+          -3.4230289061227373e-07,
+          0.0,
+          -3.4230289082169246e-07,
+          2.5336964365219284e-09,
+          -0.9999999999999414,
+          0.0,
+          -8.265300092668646e-08,
+          0.9999999999999967,
+          2.5337247288832206e-09,
+          0.0,
+          0.0007327238135545148,
+          -0.10750001218610783,
+          -0.016777453015451083,
+          1.0
+        ],
+        [
+          0.9999999999999282,
+          1.264526582810096e-07,
+          -3.576197727788708e-07,
+          0.0,
+          -3.576197741754556e-07,
+          1.1044306597092486e-08,
+          -0.999999999999936,
+          0.0,
+          -1.2645265433133908e-07,
+          0.999999999999992,
+          1.1044351819062783e-08,
+          0.0,
+          0.03481346663056553,
+          -0.10749999694960172,
+          0.11041347652949114,
+          1.0
+        ]
+      ],
+      "maxMatrixResidual": 3.576197741754556e-07,
+      "positionErrorsMm": [
+        0.0002054055636689886,
+        0.0002355096400311995
+      ],
+      "localContactSeparationMm": 131.67774902946184,
+      "gasketFaceContactDwellSeconds": 2.016,
+      "gasketTravelM": 0,
+      "gasketSamples": 5,
+      "maxGasketFaceMatrixResidual": 1.2247453201652862e-16,
+      "assemblyBeforeSecondAttachment": true
+    },
+    {
+      "part": 6,
+      "sequencePassed": true,
+      "gripModes": [
+        1,
+        2
+      ],
+      "localContactMatricesMeters": [
+        [
+          0.9999999999999967,
+          8.202860143740386e-08,
+          1.5224285946496783e-08,
+          0.0,
+          1.5224280906908625e-08,
+          6.143696332148177e-08,
+          -0.999999999999998,
+          0.0,
+          -8.20286023727376e-08,
+          0.9999999999999949,
+          6.143696207265509e-08,
+          0.0,
+          0.0007324462769478573,
+          -0.10750001916277108,
+          -0.016777421029564366,
+          1.0
+        ],
+        [
+          0.999999999999992,
+          1.258282588266656e-07,
+          -9.259364022390738e-11,
+          0.0,
+          -9.260244160528254e-11,
+          6.9947573491608e-08,
+          -0.9999999999999976,
+          0.0,
+          -1.2582825882018858e-07,
+          0.9999999999999896,
+          6.994757350325945e-08,
+          0.0,
+          0.034813143619743504,
+          -0.1075000114395068,
+          0.11041352070016223,
+          1.0
+        ]
+      ],
+      "maxMatrixResidual": 1.258282588266656e-07,
+      "positionErrorsMm": [
+        9.709753824033648e-05,
+        0.0001051878357710021
+      ],
+      "localContactSeparationMm": 131.67774902946212,
+      "gasketFaceContactDwellSeconds": 2.016,
+      "gasketTravelM": 0,
+      "gasketSamples": 5,
+      "maxGasketFaceMatrixResidual": 1.5265566588595902e-16,
+      "assemblyBeforeSecondAttachment": true
+    }
+  ],
+  "expectedTopGripAnglesDeg": [
+    -5,
+    35
+  ],
+  "expectedTopGripSeparationMm": 131.67775518038243,
+  "massAndInertiaAssumptions": {
+    "emptyToolKg": 0.9,
+    "pipeKg": 2.5,
+    "combinedKg": 3.4,
+    "loadedIsotropicInertiaKgM2": 0.05,
+    "gasketMassIncluded": false
+  },
+  "scope": "Actual attachment/release/assembly events and pipe-local TCP matrices. Confirms two different suction sites, complete order and flush kinematic gasket dwell. This is not vacuum-force or material-deformation validation."
+}

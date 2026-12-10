@@ -1,0 +1,47 @@
+﻿MA6212 Robot Handling Simulation
+
+Environment / 软件环境
+Windows; RobotStudio 2026.3; RobotWare 8.2.2 with OmniCore virtual-controller support.
+Robot: ABB IRB1300A, 12 kg / 1.4 m; controller: OmniCore E10 Type A.
+The travelled TCP display is embedded in the station's Smart Component. No separate trajectory Add-In installation is required.
+轨迹显示已包含在工作站的 Smart Component 中，不需要单独安装轨迹插件。
+
+Open and demonstrate / 打开与演示
+1. Extract the complete submission to a local writable folder.
+   将整个提交包完整解压到本地可写目录。
+2. In RobotStudio, select File > Open and open RobotStudio/MA6212_Simulation.rspag.
+   Choose Unpack & Work, restore into a new local folder, and wait for the virtual controller to start.
+   选择 Unpack & Work，恢复到新目录并等待虚拟控制器启动。
+3. If Verify Smart Component appears, confirm the project source in Code/SmartComponent/CellLogic.cs before choosing Yes.
+   Always trust is not required.
+   如出现组件信任提示，核对本项目源码后选择 Yes，无需勾选 Always trust。
+4. Confirm that the virtual controller permits External Control, Write Access and Motion Control.
+   If write-access permission is requested, grant it to this RobotStudio session for the virtual controller.
+   If the state is GuardStop, open Virtual FlexPendant, perform Reset and confirm MotorsOn before starting.
+   确认当前虚拟控制器已允许 External Control、Write Access 和 Motion Control；如出现写权限请求，按界面授权给本次 RobotStudio 会话。
+   若显示 GuardStop，在 Virtual FlexPendant 执行 Reset，确认进入 MotorsOn 后再启动。
+5. Select Simulation > MA6212_CellSimulation. The RAPID entry is main, which calls RunSix.
+   Click Play to run the robot and workpiece logic together.
+   选择上述仿真配置，RAPID 入口为 main（内部调用 RunSix），然后点击 Play。
+6. Observe conveyor pickup, intermediate release and gasket contact, pickup at a different suction point, and six indexed box placements.
+   The layout is a centred robot, right-hand conveyor, left-hand intermediate station and forward packing box.
+   演示顺序为：右侧送料带抓取 → 左侧中间工位放下及垫圈接触 → 换位置再次吸取 → 前方箱内依次装入六件。
+7. The path accumulates only as the robot travels. A new Start clears the previous path; Stop retains the current travelled path.
+   After normal completion, Stop then Play repeats the demonstration. Save the station after Stop to retain this run's path for reopening.
+   轨迹随实际运动逐步留下；新一轮 Start 清空旧轨迹，Stop 保留本轮。正常完成后 Stop 再 Play 可重复演示；若需下次打开仍看到本轮轨迹，请停止后 Save 工作站。
+   Inspect a held-load fault before resetting. / 持有工件时出现故障，应先检查再复位。
+
+Files / 材料
+Report/MA6212_Report.docx: English report with identified group photograph.
+RobotStudio/MA6212_Simulation.rspag: official station and controller Pack & Go.
+Models: external robot, pipe, gasket, intermediate support and embedded logic library.
+Code: RAPID, tool/I/O data, Smart Component source and code listing.
+Results: actual run records, travelled-path checks and screenshots.
+Reference/Assignment.pdf: unchanged assignment brief.
+
+Specifications and scope / 规格与范围
+The brief specifies IRC5; the selected controller is OmniCore E10 Type A. Instructor acceptance of this difference is unconfirmed.
+The pipe retains OD 215 mm, wall 15 mm and assigned mass 2.5 kg. Its extended 120-degree internal-angle geometry does not retain the brief's 150 mm height.
+Vision uses six reproducible planar offset samples. Suction attachment and gasket contact are kinematic models. Sampled clearance and conditional static support checks do not establish physical vacuum capacity or rigid-body dynamics.
+原题指定 IRC5，当前为 OmniCore E10 Type A；弯管保留外径、壁厚和指定质量，加长的 120° 内夹角模型不再保持原题 150 mm 高度。这些差异尚未取得教师确认。
+视觉为六组可复现偏移；吸附和垫圈接触为运动学模型。已验证内容和范围以报告及 Results 中的实际记录为准。

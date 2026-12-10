@@ -1,0 +1,117 @@
+{
+  "source": "Results/SimulationResults.json",
+  "scope": "Actual six-part execution through the native SimulationPlay command with travelled TCP display embedded in the station component; no external trajectory add-in or pre-clear procedure.",
+  "nativePlayCommand": "SimulationPlay",
+  "freshEvents": true,
+  "freshBoxReleases": 6,
+  "noPreClearProcedure": true,
+  "rows": [
+    {
+      "part": 1,
+      "cycle": 7.957,
+      "feed": 0.912,
+      "dwell": 2.016,
+      "releaseResidualMm": 4.72699972566242e-05
+    },
+    {
+      "part": 2,
+      "cycle": 8.088,
+      "feed": 0.912,
+      "dwell": 2.016,
+      "releaseResidualMm": 2.5526120400830333e-05
+    },
+    {
+      "part": 3,
+      "cycle": 8.064,
+      "feed": 0.912,
+      "dwell": 2.016,
+      "releaseResidualMm": 0.00011006987312767231
+    },
+    {
+      "part": 4,
+      "cycle": 8.26,
+      "feed": 0.912,
+      "dwell": 2.016,
+      "releaseResidualMm": 0.00011496365829187219
+    },
+    {
+      "part": 5,
+      "cycle": 8.136,
+      "feed": 0.912,
+      "dwell": 2.016,
+      "releaseResidualMm": 0.00014042127534389574
+    },
+    {
+      "part": 6,
+      "cycle": 8.16,
+      "feed": 0.912,
+      "dwell": 2.016,
+      "releaseResidualMm": 0.00020627723906639956
+    }
+  ],
+  "cycles": [
+    7.957,
+    8.088,
+    8.064,
+    8.26,
+    8.136,
+    8.16
+  ],
+  "batch": 48.665,
+  "mean": 8.110833333333334,
+  "throughput": 443.85081680879483,
+  "minCycle": 7.957,
+  "maxCycle": 8.26,
+  "spread": 0.30299999999999994,
+  "feedDwellSharePercent": 36.099866433781976,
+  "minReleaseResidualMm": 2.5526120400830333e-05,
+  "maxReleaseResidualMm": 0.00020627723906639956,
+  "events": {
+    "SIMULATION_START": 1,
+    "EMPTY_NEW_BOX_RESET": 1,
+    "CONVEYOR_FEED_START": 6,
+    "CONVEYOR_FEED_SAMPLE": 30,
+    "CONVEYOR_ARRIVED": 6,
+    "VISION_POSE_COMMITTED": 6,
+    "ATTACH_CONFIRMED": 12,
+    "MIDDLE_RELEASE_CONFIRMED": 6,
+    "GASKET_INSERT_START": 6,
+    "GASKET_INSERT_SAMPLE": 30,
+    "GASKET_ASSEMBLY_CONFIRMED": 6,
+    "BOX_RELEASE_CONFIRMED": 6,
+    "SIMULATION_STOP": 1
+  },
+  "completed": 6,
+  "fault": false,
+  "error": 0,
+  "runtimeGeometryQueries": {
+    "main": 60471,
+    "robotPipe": 304,
+    "activeGasket": 697,
+    "strictPipeFixture": 912
+  },
+  "liveTrail": {
+    "sampleCount": 1191,
+    "renderedPointCount": 1153,
+    "firstSimulationTimeMs": 24,
+    "lastSimulationTimeMs": 48960,
+    "totalLengthM": 44.19968249009557,
+    "lineWidthPixels": 3,
+    "retentionLengthM": 500,
+    "boundViewCount": 2,
+    "recording": false,
+    "startedWithoutPriorTrail": true,
+    "error": "",
+    "source": "SmartComponent.OnSimulationStepEndAsync",
+    "externalAddInRequired": false,
+    "nativeSavedSegments": 30
+  },
+  "flangeRelationConstant": true,
+  "wallSeconds": 21.853399,
+  "preflightEvidenceScope": "Existing same-geometry sampled preflight remains separate from this new runtime validation.",
+  "preflightSamples": 2738,
+  "preflightQueries": 127030,
+  "rawRunSHA256": "969174647abb2dce57f84914f9e9792a2282f4cab9ec7600b74bc7f995878410",
+  "runSHA256": "27b82a7f7d6fb3858ed78862eaea455db9f5935a6e715949168a7baf23b63d5c",
+  "hashBasis": "runSHA256 identifies the supplied portable selection in Results/SimulationResults.json; rawRunSHA256 identifies the internally preserved unabridged recording. All numerical measurements are unchanged."
+}

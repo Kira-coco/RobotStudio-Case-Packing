@@ -1,0 +1,239 @@
+{
+  "passed": true,
+  "source": "SimulationResults.json",
+  "inputs": "SupportInputs.json",
+  "controllerId": "{7D8BA65D-B53C-4824-A695-B327165EF10B}",
+  "assembly": "MA6212.CellLogic, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "actualSourceNominalM": [
+    -0.75,
+    0.01,
+    0.5075
+  ],
+  "actualMiddleMatrix": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0.73,
+    -0.06,
+    0.5346303078757695,
+    1
+  ],
+  "placementChecks": [
+    {
+      "part": 1,
+      "place": "source",
+      "poseMatrixResidual": 0.0,
+      "positionErrorMm": 0.0,
+      "actualPipeDatumZM": 0.5075,
+      "actualTransformedOuterMeshMinZM": 0.39999999999999997,
+      "expectedSupportZM": 0.4,
+      "meshBottomErrorMm": 5.551115123125783e-14,
+      "modelYVersusWorldDownAxisResidual": 0.0
+    },
+    {
+      "part": 1,
+      "place": "middle",
+      "poseMatrixResidual": 1.516473954609161e-07,
+      "positionErrorMm": 0.00010607140394858092
+    },
+    {
+      "part": 1,
+      "place": "secondPickup",
+      "poseMatrixResidual": 1.5164739546091378e-07,
+      "positionErrorMm": 0.00010607140394858092
+    },
+    {
+      "part": 1,
+      "place": "box",
+      "poseMatrixResidual": 4.825338449710924e-08,
+      "positionErrorMm": 4.7269997256624195e-05,
+      "actualPipeDatumZM": 0.4615000136020446,
+      "actualTransformedOuterMeshMinZM": 0.3540000131393789,
+      "expectedSupportZM": 0.354,
+      "meshBottomErrorMm": 1.3139378918225475e-05,
+      "modelYVersusWorldDownAxisResidual": 4.832624350681176e-08
+    },
+    {
+      "part": 2,
+      "place": "source",
+      "poseMatrixResidual": 0.0,
+      "positionErrorMm": 0.0,
+      "actualPipeDatumZM": 0.5075,
+      "actualTransformedOuterMeshMinZM": 0.39999999999999997,
+      "expectedSupportZM": 0.4,
+      "meshBottomErrorMm": 5.551115123125783e-14,
+      "modelYVersusWorldDownAxisResidual": 0.0
+    },
+    {
+      "part": 2,
+      "place": "middle",
+      "poseMatrixResidual": 1.519502930428259e-07,
+      "positionErrorMm": 7.517406225661411e-05
+    },
+    {
+      "part": 2,
+      "place": "secondPickup",
+      "poseMatrixResidual": 1.5195029304282406e-07,
+      "positionErrorMm": 7.517406225661411e-05
+    },
+    {
+      "part": 2,
+      "place": "box",
+      "poseMatrixResidual": 8.894434260664045e-08,
+      "positionErrorMm": 2.5526120400830337e-05,
+      "actualPipeDatumZM": 0.4615000116277412,
+      "actualTransformedOuterMeshMinZM": 0.354000004586273,
+      "expectedSupportZM": 0.354,
+      "meshBottomErrorMm": 4.586273028017729e-06,
+      "modelYVersusWorldDownAxisResidual": 9.548347973184597e-08
+    },
+    {
+      "part": 3,
+      "place": "source",
+      "poseMatrixResidual": 0.0,
+      "positionErrorMm": 0.0,
+      "actualPipeDatumZM": 0.5075,
+      "actualTransformedOuterMeshMinZM": 0.39999999999999997,
+      "expectedSupportZM": 0.4,
+      "meshBottomErrorMm": 5.551115123125783e-14,
+      "modelYVersusWorldDownAxisResidual": 0.0
+    },
+    {
+      "part": 3,
+      "place": "middle",
+      "poseMatrixResidual": 1.5200400561100402e-07,
+      "positionErrorMm": 6.699959574944611e-05
+    },
+    {
+      "part": 3,
+      "place": "secondPickup",
+      "poseMatrixResidual": 1.520040056110017e-07,
+      "positionErrorMm": 6.699959574944611e-05
+    },
+    {
+      "part": 3,
+      "place": "box",
+      "poseMatrixResidual": 1.0197738120609756e-07,
+      "positionErrorMm": 0.00011006987312767231,
+      "actualPipeDatumZM": 0.4615000037531105,
+      "actualTransformedOuterMeshMinZM": 0.35400000141429705,
+      "expectedSupportZM": 0.354,
+      "meshBottomErrorMm": 1.414297068347281e-06,
+      "modelYVersusWorldDownAxisResidual": 5.304522860417864e-08
+    },
+    {
+      "part": 4,
+      "place": "source",
+      "poseMatrixResidual": 0.0,
+      "positionErrorMm": 0.0,
+      "actualPipeDatumZM": 0.5075,
+      "actualTransformedOuterMeshMinZM": 0.39999999999999997,
+      "expectedSupportZM": 0.4,
+      "meshBottomErrorMm": 5.551115123125783e-14,
+      "modelYVersusWorldDownAxisResidual": 0.0
+    },
+    {
+      "part": 4,
+      "place": "middle",
+      "poseMatrixResidual": 2.057826993678447e-07,
+      "positionErrorMm": 3.986825110083923e-05
+    },
+    {
+      "part": 4,
+      "place": "secondPickup",
+      "poseMatrixResidual": 2.0578269936783804e-07,
+      "positionErrorMm": 3.986825110083923e-05
+    },
+    {
+      "part": 4,
+      "place": "box",
+      "poseMatrixResidual": 2.404712549086696e-07,
+      "positionErrorMm": 0.00011496365829187219,
+      "actualPipeDatumZM": 0.461500046140286,
+      "actualTransformedOuterMeshMinZM": 0.3540000407543983,
+      "expectedSupportZM": 0.354,
+      "meshBottomErrorMm": 4.07543983005354e-05,
+      "modelYVersusWorldDownAxisResidual": 2.35752869253961e-07
+    },
+    {
+      "part": 5,
+      "place": "source",
+      "poseMatrixResidual": 0.0,
+      "positionErrorMm": 0.0,
+      "actualPipeDatumZM": 0.5075,
+      "actualTransformedOuterMeshMinZM": 0.39999999999999997,
+      "expectedSupportZM": 0.4,
+      "meshBottomErrorMm": 5.551115123125783e-14,
+      "modelYVersusWorldDownAxisResidual": 0.0
+    },
+    {
+      "part": 5,
+      "place": "middle",
+      "poseMatrixResidual": 3.248905631639536e-07,
+      "positionErrorMm": 0.00020025602399224995
+    },
+    {
+      "part": 5,
+      "place": "secondPickup",
+      "poseMatrixResidual": 3.248905631639327e-07,
+      "positionErrorMm": 0.00020025602399224995
+    },
+    {
+      "part": 5,
+      "place": "box",
+      "poseMatrixResidual": 3.536459269870562e-07,
+      "positionErrorMm": 0.00014042127534389572,
+      "actualPipeDatumZM": 0.4615000036762512,
+      "actualTransformedOuterMeshMinZM": 0.35400000364200773,
+      "expectedSupportZM": 0.354,
+      "meshBottomErrorMm": 3.6420077509369264e-06,
+      "modelYVersusWorldDownAxisResidual": 2.1855682586901858e-07
+    },
+    {
+      "part": 6,
+      "place": "source",
+      "poseMatrixResidual": 0.0,
+      "positionErrorMm": 0.0,
+      "actualPipeDatumZM": 0.5075,
+      "actualTransformedOuterMeshMinZM": 0.39999999999999997,
+      "expectedSupportZM": 0.4,
+      "meshBottomErrorMm": 5.551115123125783e-14,
+      "modelYVersusWorldDownAxisResidual": 0.0
+    },
+    {
+      "part": 6,
+      "place": "middle",
+      "poseMatrixResidual": 1.5105153381122259e-07,
+      "positionErrorMm": 8.83126416241996e-05
+    },
+    {
+      "part": 6,
+      "place": "secondPickup",
+      "poseMatrixResidual": 1.5105153381122079e-07,
+      "positionErrorMm": 8.83126416241996e-05
+    },
+    {
+      "part": 6,
+      "place": "box",
+      "poseMatrixResidual": 2.3192147857588562e-07,
+      "positionErrorMm": 0.00020627723906639953,
+      "actualPipeDatumZM": 0.4615000245560172,
+      "actualTransformedOuterMeshMinZM": 0.3540000222616411,
+      "expectedSupportZM": 0.354,
+      "meshBottomErrorMm": 2.226164114160767e-05,
+      "modelYVersusWorldDownAxisResidual": 2.3233815947078583e-07
+    }
+  ],
+  "maxMeshBottomErrorMm": 4.07543983005354e-05,
+  "maxPosePositionErrorMm": 0.00020627723906639953,
+  "scope": "New recorded placement matrices checked against unchanged CAD outer vertices and saved poses. Confirms horizontal bend plane, direct conveyor/box-liner support heights, middle pose and vision/workpiece agreement. This offline check is not a new native contact, robot reachability, collision sweep, rigid-body or friction dynamics test."
+}
